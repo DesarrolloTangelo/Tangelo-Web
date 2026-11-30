@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Ilustración de equipamiento productivo">
+ <defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#F5F8FC"/><stop offset="1" stop-color="#DCE9F4"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".75"/><stop offset="1" stop-color="#D1E3F0" stop-opacity=".25"/></linearGradient></defs>
+ <rect width="1280" height="720" fill="url(#bg)"/><path d="M0 572h1280v148H0" fill="#D5DFEA"/>
+ <g opacity=".55" fill="#C2D2E3"><rect x="58" y="98" width="170" height="426" rx="12"/><rect x="1045" y="78" width="174" height="447" rx="12"/><rect x="258" y="43" width="160" height="484" rx="8"/><rect x="882" y="35" width="115" height="492" rx="8"/></g>
+ <g opacity=".42" fill="url(#glass)"><rect x="78" y="118" width="130" height="310" rx="8"/><rect x="1065" y="101" width="131" height="319" rx="8"/></g>
+ <circle cx="1006" cy="160" r="128" fill="#EB685C" opacity=".11"/><circle cx="301" cy="477" r="134" fill="#EB685C" opacity=".08"/>
+ <ellipse cx="658" cy="586" rx="388" ry="42" fill="#102E4E" opacity=".12"/><g transform="translate(337,174)"><path d="M77 218h313v46H77z" fill="#ED905D"/><rect x="104" y="124" width="200" height="95" rx="14" fill="#F7B65D"/><path d="M193 123V52h104l59 71" fill="none" stroke="#27496B" stroke-width="18"/><rect x="299" y="112" width="34" height="110" rx="10" fill="#203A5B"/><circle cx="131" cy="255" r="46" fill="#2B3442"/><circle cx="321" cy="255" r="43" fill="#2B3442"/><circle cx="131" cy="255" r="22" fill="#E2EAF1"/><circle cx="321" cy="255" r="20" fill="#E2EAF1"/><path d="M416 45v219h104" stroke="#263B59" stroke-width="19" fill="none"/><rect x="456" y="99" width="114" height="119" fill="#C99462"/><path d="M455 99h114" stroke="#946B4C" stroke-width="6"/></g>
+ <path d="M94 564h1088" stroke="#A3B7CB" stroke-width="5" opacity=".55"/>
+ <path d="M0 0h1280" stroke="#EB685C" stroke-width="13"/>
+ </svg>
