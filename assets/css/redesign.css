@@ -1523,3 +1523,9 @@ body:has(.faq-grupo) main .btn--claro{background:#4835FF!important;color:#fff!im
  .tg-home-benefits__grid--no-numbers article h3{font-size:1.45rem!important}
 }
 @media(prefers-reduced-motion:reduce){.tg-asset-choice__number--icon{transition:none!important}}
+
+
+/* Ajustes paquete 30 Nov - otros activos + aliados gris */
+.tg-ally-benefits.seccion--suave{background:#f3f5f9;}
+.tg-ally-benefits.seccion--suave .tg-advantage-grid{margin-top:28px;}
+.tg-ally-benefits.seccion--suave .tg-advantage{box-shadow:0 18px 40px rgba(4,20,46,.10);}
