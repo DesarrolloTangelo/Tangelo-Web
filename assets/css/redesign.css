@@ -1531,111 +1531,21 @@ body:has(.faq-grupo) main .btn--claro{background:#4835FF!important;color:#fff!im
 .tg-ally-benefits.seccion--suave .tg-advantage{box-shadow:0 18px 40px rgba(4,20,46,.10);}
 
 
-/* 30-11-2026 / Aliados: replicar el acabado de Arrendamiento - Asi trabajamos.
-   Los cuatro bloques originales se conservan sin alterar su contenido. */
-section.tg-ally-benefits.tg-ally-benefits--lease-match {
-  background:#F3F4F8!important;
-  color:#04142E!important;
-  padding-top:80px;
-  padding-bottom:86px;
-}
-.tg-ally-benefits--lease-match .encabezado-seccion h2 {
-  color:#04142E!important;
-}
-.tg-ally-benefits--lease-match .encabezado-seccion p.lead {
-  color:#4D576B!important;
-}
-.tg-ally-benefits--lease-match .encabezado-seccion .etiqueta {
-  color:#4835FF!important;
-}
-.tg-ally-benefits--lease-match .tg-allies-process-grid {
-  display:grid!important;
-  grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr)!important;
-  grid-template-rows:repeat(2,minmax(218px,auto));
-  gap:22px!important;
-  margin-top:48px!important;
-  align-items:stretch!important;
-}
-.tg-ally-benefits--lease-match .tg-allies-process-grid .tg-advantage {
-  background:#071531!important;
-  color:#fff!important;
-  min-height:230px!important;
-  padding:36px 39px!important;
-  border:none!important;
-  border-top:7px solid #FAAE60!important;
-  border-radius:32px!important;
-  box-shadow:0 20px 36px rgba(4,20,46,.09)!important;
-  display:flex!important;
-  flex-direction:column!important;
-  justify-content:center!important;
-}
-.tg-ally-benefits--lease-match .tg-advantage h3 {
-  margin:0 0 20px!important;
-  color:#fff!important;
-  font-size:clamp(1.35rem,1.9vw,1.7rem)!important;
-  font-weight:750;
-  line-height:1.18!important;
-}
-.tg-ally-benefits--lease-match .tg-advantage p {
-  color:#F3F5F9!important;
-  font-size:clamp(.99rem,1.08vw,1.08rem)!important;
-  line-height:1.6!important;
-}
-.tg-ally-benefits--lease-match .tg-allies-process-grid .tg-advantage:first-child {
-  grid-column:1;
-  grid-row:1 / 3;
-  min-height:480px!important;
-  border-top-color:#06C992!important;
-  padding:40px 40px!important;
-}
-.tg-ally-benefits--lease-match .tg-advantage:first-child h3 {
-  color:#06C992!important;
-  font-size:clamp(1.65rem,2.5vw,2.15rem)!important;
-}
-.tg-ally-benefits--lease-match .tg-allies-process-grid .tg-advantage:nth-child(2) {
-  grid-column:2;
-  grid-row:1;
-  border-top-color:#EB685C!important;
-}
-.tg-ally-benefits--lease-match .tg-allies-process-grid .tg-advantage:nth-child(3) {
-  grid-column:3;
-  grid-row:1;
-  border-top-color:#4835FF!important;
-}
-.tg-ally-benefits--lease-match .tg-allies-process-grid .tg-advantage:nth-child(4) {
+/* 09-12-2026 / Aliados - Soluciones a tu medida usa exactamente los estilos
+   de Arrendamiento - Así trabajamos (.tg-lease-advantage / .tg-advantage-grid--brand).
+   Solo se adapta el cuarto bloque a una composición de cuatro tarjetas. */
+.tg-lease-advantage .tg-advantage-grid--aliados .tg-advantage:last-child {
   grid-column:2 / 4;
-  grid-row:2;
-  border-top-color:#FAAE60!important;
 }
-@media(max-width:980px){
-  .tg-ally-benefits--lease-match .tg-allies-process-grid {
-    grid-template-columns:repeat(2,minmax(0,1fr))!important;
-    grid-template-rows:auto!important;
+@media (max-width:900px) {
+  .tg-lease-advantage .tg-advantage-grid--aliados .tg-advantage:last-child {
+    grid-column:1 / -1;
   }
-  .tg-ally-benefits--lease-match .tg-allies-process-grid .tg-advantage:first-child {
-    grid-column:1;
-    grid-row:1 / 3;
-    min-height:400px!important;
-  }
-  .tg-ally-benefits--lease-match .tg-allies-process-grid .tg-advantage:nth-child(2) {grid-column:2;grid-row:1;}
-  .tg-ally-benefits--lease-match .tg-allies-process-grid .tg-advantage:nth-child(3) {grid-column:2;grid-row:2;}
-  .tg-ally-benefits--lease-match .tg-allies-process-grid .tg-advantage:nth-child(4) {grid-column:1 / 3;grid-row:3;}
 }
-@media(max-width:650px){
-  section.tg-ally-benefits.tg-ally-benefits--lease-match {padding-top:58px;padding-bottom:65px;}
-  .tg-ally-benefits--lease-match .tg-allies-process-grid {
-    grid-template-columns:minmax(0,1fr)!important;
-    gap:16px!important;
-    margin-top:30px!important;
+@media (max-width:620px) {
+  .tg-lease-advantage .tg-advantage-grid--aliados .tg-advantage:last-child {
+    grid-column:auto;
   }
-  .tg-ally-benefits--lease-match .tg-allies-process-grid .tg-advantage:nth-child(n) {
-    grid-column:1!important;
-    grid-row:auto!important;
-    min-height:unset!important;
-    padding:30px 28px!important;
-    border-radius:23px!important;
-  }
-  .tg-ally-benefits--lease-match .tg-allies-process-grid .tg-advantage:first-child {min-height:245px!important;}
 }
 
 /* Redes sociales bajo el logo del pie: iconos visibles y SIN enlaces activos. */
