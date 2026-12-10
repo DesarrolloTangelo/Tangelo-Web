@@ -1616,3 +1616,93 @@ body:has(.faq-grupo) main .btn--claro{background:#4835FF!important;color:#fff!im
  .tg-web-privacy-file-note{flex-basis:100%}
 }
 @media(max-width:420px){.tg-web-privacy-download{width:100%;padding:14px 12px}}
+
+
+/* ============================================================
+   TANGELO · Footer de marca · 10 diciembre 2026
+   Sólo ajusta la primera columna del footer y su distribución.
+   Logotipo original, regla blanca y eslogan como referencia.
+   LinkedIn conserva su enlace y fluye debajo del eslogan.
+   ============================================================ */
+@media (min-width:1101px) {
+  .footer .footer__grid {
+    grid-template-columns:minmax(0,2.25fr) minmax(0,1fr) minmax(0,.82fr) minmax(0,1.25fr);
+    gap:clamp(20px,2.2vw,30px);
+    align-items:start;
+  }
+}
+.footer .tg-footer-brand {
+  min-width:0;
+  width:100%;
+  max-width:430px;
+}
+.footer .tg-footer-brand .tg-footer-brand__logo {
+  display:block;
+  margin:0;
+  width:100%;
+  height:auto;
+  line-height:0;
+}
+.footer .tg-footer-brand .tg-footer-brand__logo img {
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:430px;
+  max-height:none;
+  object-fit:contain;
+  object-position:left center;
+}
+.footer .tg-footer-brand__divider {
+  display:block;
+  width:100%;
+  height:4px;
+  margin:23px 0 26px;
+  background:#fff;
+}
+.footer .tg-footer-brand__slogan {
+  display:block;
+  margin:0;
+  color:#fff;
+  font-size:clamp(22px,2.35vw,30px);
+  font-weight:400;
+  line-height:1.24;
+  letter-spacing:-.018em;
+}
+.footer .tg-footer-brand__slogan span,
+.footer .tg-footer-brand__slogan strong {
+  display:block;
+  white-space:normal;
+}
+.footer .tg-footer-brand__slogan strong {
+  color:#fff;
+  font-weight:700;
+}
+.footer .tg-footer-brand .tg-footer-social {
+  display:flex;
+  position:static;
+  margin:30px 0 0;
+  padding:0;
+  clear:both;
+  justify-content:flex-start;
+  align-items:center;
+  width:auto;
+  height:auto;
+}
+.footer .tg-footer-brand .tg-footer-social__icon {
+  position:static;
+  cursor:pointer;
+}
+@media (min-width:561px) and (max-width:1100px) {
+  .footer .footer__grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:34px 30px;
+  }
+  .footer .tg-footer-brand {grid-column:1/-1;}
+}
+@media (max-width:560px) {
+  .footer .footer__grid {grid-template-columns:minmax(0,1fr);gap:34px;}
+  .footer .tg-footer-brand {max-width:360px;}
+  .footer .tg-footer-brand__divider {margin:18px 0 21px;height:3px;}
+  .footer .tg-footer-brand__slogan {font-size:clamp(21px,5.4vw,27px);}
+  .footer .tg-footer-brand .tg-footer-social {margin-top:24px;}
+}
